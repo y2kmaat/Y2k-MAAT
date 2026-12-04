@@ -1,0 +1,13 @@
+{
+  "name": "Y2K LIFE",
+  "short_name": "Y2K LIFE",
+  "description": "Personal money tracker: spending, income, receipts, kids' savings, cards and meeting notes.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#fbf6ea",
+  "theme_color": "#0b2416",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}
